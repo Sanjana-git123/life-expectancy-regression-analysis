@@ -40,5 +40,3 @@ https://www.kaggle.com/datasets/kumarajarshi/life-expectancy-who
 ## Author
 **Sanjana Sharma**
 
-M.Sc. Statistics – Data Science  
-Vishwakarma University, Pune
